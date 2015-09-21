@@ -7,12 +7,12 @@ Passwords are probably one of the weakest parts of the Internet (authors rambl
 First of all whenever you hear password, you should think passphrase, gone are the days where you can use one word as a passphrase.
 
 Passphrases should be:
-*10-20 Characters long in almost all cases the longer the better
-*Make use of upper and lower case
-*Make use of special characters and numbers (space bar and tab often counts too)
-*Something you can remember (sometimes)
-*Not used on other sides (You shouldn't re-use the same password on your email, for banking etc.)
+* 10-20 Characters long in almost all cases the longer the better
+* Make use of upper and lower case
+* Make use of special characters and numbers (space bar and tab often counts too)
+* Something you can remember (sometimes)
+* Not used on other sides (You shouldn't re-use the same password on your email, for banking etc.)
 
 ##Tips
-*Use a password manager whenever possible
-*Enable 2-Factor Authentication wherever possible
+* Use a [[password manager|password-manager]] whenever possible
+* Enable [[2-Factor Authentication|2FA]] wherever possible
