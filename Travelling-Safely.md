@@ -28,4 +28,4 @@ You may be OK to perform the following:
 
 ##Other Stuff
 * Consider using [[Tor|tor]] if your security / privacy needs are great.
-* Wait until you get home to post your pictures (see [[Social Media|Social Media]]
+* Wait until you get home to post your pictures (see [[Social Media|Social Media]])
