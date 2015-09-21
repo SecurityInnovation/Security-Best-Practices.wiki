@@ -11,7 +11,7 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 
 ##Topics
 
-1. Email
+1. [[Email|Email]]
 2. Text Messaging SMS
 3 Chat (Gtalk / other messengers)
 4.  Local Storage
