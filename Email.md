@@ -9,5 +9,4 @@ If you have a sensitive file that you want to send to someone, consider compress
 ##Hard Solution
 Strong email security usually requires some technical forethought from the company / parties involved. Two leading solutions are PGP/GPG and SMIME. --More details to be added
 
-##Technical Guide
 
