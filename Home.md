@@ -27,7 +27,7 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[GPS Tagging|GPS]]
 1. [[Updates|Updates]]
 1. [[Social Engineering|Social Engineering]]
-1. [[Browser Security|Browswer]]
+1. [[Browser Security|Browser Security]]
 1. [[Safe Torrenting|Torrenting]]
 1. [[Backups and iCloud|backups]]
 1. [[VPN|VPN]]
