@@ -7,4 +7,7 @@ Social media can be loaded with traps and people looking to miss-use your person
 1. If your privacy / security is important to you is important think very carefully about each and every post and what you choose to share. Not sharing is OK too.
 1. Review the privacy settings for all accounts to ensure that your are only sharing the data you choose to publicly.
 1. Avoid the temptation to post location information "Having a great time at..." Where possible post it at the end of the experience. "Had a great time last night at..." or not at all. Wait till you get home until you post your vacation pictures
-1. To Some people social media and dating accounts have more sensitive information then your banking information protect them as such. See [[Passwords|Passwords]] and [[Two-Factor Authentication|Two-Factor Authentication]] Sections
+1. To some people social media and dating accounts have more sensitive information then your banking information protect them as such. See [[Passwords|Passwords]] and [[Two-Factor Authentication|Two-Factor Authentication]] Sections
+
+##Resources
+In the wake of the Ashley Madison data breach 
