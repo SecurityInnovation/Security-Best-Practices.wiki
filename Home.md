@@ -23,7 +23,7 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[Password Managers|Password-Managers]]
 1. [[Two-Factor Authentication (2FA)|Two-Factor Authentication]]
 1. [[SSL /TLS|SSL]]
-1. [[Social Media and Dating Sites|Social]]
+1. [[Social Media and Dating Sites|Social Media]]
 1. [[GPS Tagging|GPS]]
 1. [[Updates|Updates]]
 1. [[Social Engineering|SE]]
