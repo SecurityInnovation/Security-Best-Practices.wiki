@@ -32,5 +32,6 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[Backups and iCloud|backups]]
 1. [[VPN|VPN]]
 1. [[Proxies|Proxies]]
+1. [[Travelling Safely|Travelling Safely]]
 
 ##Additional Resources and References
