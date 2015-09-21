@@ -12,24 +12,24 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 ##Topics
 
 1. [[Email|Email]]
-2. Text Messaging SMS
-3 Chat (Gtalk / other messengers)
-4.  Local Storage
-5. Device Specific Solutions
-6. iOS Mobile Devices
-7. Android Mobile Devices
-8. Passwords
-9. Password Managers
-10. 2-Factor Authentication (2FA)
-11. SSL /TLS
-12. Social Media and Dating Sites
-13. GPS Tagging
-14. Updates
-15. Social Engineering
-16. Browser Security
-17. Safe Torrenting
-18. Backups and iCloud
-19. VPN
-20. Proxies
+1. Text Messaging SMS
+1. Chat (Gtalk / other messengers)
+1. Local Storage
+1. Device Specific Solutions
+1. iOS Mobile Devices
+1. Android Mobile Devices
+1. Passwords
+1. Password Managers
+1. 2-Factor Authentication (2FA)
+1. SSL /TLS
+1. Social Media and Dating Sites
+1. GPS Tagging
+1. Updates
+1. Social Engineering
+1. Browser Security
+1. Safe Torrenting
+1. Backups and iCloud
+1. VPN
+1. Proxies
 
 ##Additional Resources and References
