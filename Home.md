@@ -35,3 +35,6 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[Travelling Safely|Travelling Safely]]
 
 ##Additional Resources and References
+1. https://gist.github.com/grugq/353b6fc9b094d5700c70 - Point for quick free security advice. Some points come from this source but are expanded on for more accessibility
+2. https://storify.com/thegrugq/opsec-for-dating-websites - Specific advice for online dating safety
+3. http://www.irongeek.com/i.php?page=videos/bsidessf2015/201-fck-these-guys-practical-countersurveillance-lisa-lorenzin -- Still need to pull a few apps mentioned in this talk out and include them.
