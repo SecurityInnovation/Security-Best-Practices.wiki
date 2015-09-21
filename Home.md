@@ -21,7 +21,7 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[Android Mobile Devices|Android]]
 1. [[Passwords|Passwords]]
 1. [[Password Managers|Password-Managers]]
-1. [[2-Factor Authentication (2FA)|2-Factor Authentication]]
+1. [[Two-Factor Authentication (2FA)|Two-Factor Authentication]]
 1. [[SSL /TLS|SSL]]
 1. [[Social Media and Dating Sites|Social]]
 1. [[GPS Tagging|GPS]]
