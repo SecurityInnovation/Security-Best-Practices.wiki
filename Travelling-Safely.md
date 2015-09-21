@@ -25,3 +25,6 @@ You may be OK to perform the following:
 * Look for a place to have dinner
 * Print your boarding pass (if you can't do it without using email)
 * Visit Facebook / Twitter / Instagram to see if the last kiosk user is still logged in and kindly log them out
+
+##Advanced Stuff
+*Consider using [[Tor|tor]] if your security / privacy needs are great.
