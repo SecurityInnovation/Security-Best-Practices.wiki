@@ -10,4 +10,4 @@ Social media can be loaded with traps and people looking to miss-use your person
 1. To some people social media and dating accounts have more sensitive information then your banking information protect them as such. See [[Passwords|Passwords]] and [[Two-Factor Authentication|Two-Factor Authentication]] Sections
 
 ##Resources
-In the wake of the Ashley Madison data breach 
+In the wake of the Ashley Madison data breach @OaklandElle published a number of dating specific tips. Worth a read: https://storify.com/thegrugq/opsec-for-dating-websites 
