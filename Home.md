@@ -35,6 +35,7 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[Tor|Tor]]
 1. [[Travelling Safely|Travelling Safely]]
 1. [[Wifi Security|Wifi Security]]
+1. [[Parents|Parents]]
 
 ##Additional Resources and References
 1. https://gist.github.com/grugq/353b6fc9b094d5700c70 - Point form quick free security advice. Some points come from this source but are expanded on for more accessibility
