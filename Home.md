@@ -1,5 +1,5 @@
 #Security Best Practices
-An Incomplete Security / Privacy Guide for the Masses
+An Incomplete Security / Privacy Guide for the masses
 
 ##About
 
