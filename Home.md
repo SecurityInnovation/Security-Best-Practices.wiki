@@ -28,7 +28,6 @@ Often with security and privacy concerns there exist tradeoffs with usability an
 1. [[Updates|Updates]]
 1. [[Social Engineering|Social Engineering]]
 1. [[Browser Security|Browser Security]]
-1. [[Safe Torrenting|Torrenting]]
 1. [[Backups |Backups]]
 1. [[VPN|VPN]]
 1. [[Tor|Tor]]
