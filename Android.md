@@ -1,5 +1,5 @@
 ##Threat
-With many diverse offerings of Android devices and many variations in the operating system the threat landscape for Android devices is quite broad. Often security patches are released but users do not install the updates. Cell phone providers and Carriers are also in the habit of deploying custom branded versions of operating systems with their own vulnerable software preloaded.
+With many diverse offerings of Android devices and many variations in the operating system the threat landscape for Android devices is quite broad. Often security patches are released but users do not install the updates. Cell phone providers and carriers are also in the habit of deploying custom branded versions of operating systems with their own vulnerable software preloaded.
 
 ##Tips
 * Keep your phone up to date
@@ -9,10 +9,10 @@ With many diverse offerings of Android devices and many variations in the operat
 * Ensure developer mode is not enabled
 * Do not root your device
 * Where possible use a Nexus device
-* Back up your device locally regularly
+* Back up your device locally regularly - See section on [[Backups|Backups]]
 
 ##More advanced
-Chances are the operating system that came with your phone is loaded with bloat where and vulnerabilities from your cell phone service provider. It is strongly recommended that you remove the default installed operating system and use a trusted OS that is regularly updated. Where possible use a nexus device with its generic OS or use official builds of the Cyanogen Mod (http://www.cyanogenmod.org/)
+Chances are the operating system that came with your phone is loaded with bloat wear and vulnerabilities from your cell phone service provider. It is strongly recommended that you remove the default installed operating system and use a trusted OS that is regularly updated. Where possible use a nexus device with its generic OS or use official builds of the Cyanogen Mod (http://www.cyanogenmod.org/). This can be an involved process and could risk your phone so tread carefully. 
 
 ##Additional Resources
 * http://www.cyanogenmod.org/
