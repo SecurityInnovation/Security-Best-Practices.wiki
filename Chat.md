@@ -10,4 +10,4 @@ Off-The-Record (OTR) is an encryption library that plugs into popular chat clien
 1. Connect your desired accounts (Gtalk, etc.)
 1. Install the OTR plugin -<links>
 1. Enable OTR and generate a private key / fingerprint
-1. Force encryption on all chats
+1. Force encryption on all conversations
