@@ -5,8 +5,9 @@ In using 3rd party chat applications like Skype, Gtalk, Facebook message, and co
 
 ##Modest Solution
 Off-The-Record (OTR) is an encryption library that plugs into popular chat clients (Adium for Mac or Pidgin for Windows and Nix). The setup steps for all parties that wish to communicate security is as follows:
+
 1. Download the chat client - <links>
-2. Connect your desired accounts (Gtalk, etc.)
-3. Install the OTR plugin -<links>
-4. Enable OTR and generate a private key / fingerprint
-5. Force encryption on all chats
+1. Connect your desired accounts (Gtalk, etc.)
+1. Install the OTR plugin -<links>
+1. Enable OTR and generate a private key / fingerprint
+1. Force encryption on all chats
