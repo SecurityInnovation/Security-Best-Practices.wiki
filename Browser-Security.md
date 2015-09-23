@@ -6,7 +6,7 @@ Your browser is where you interact with the Internet. At some point or another a
 * USE CHROME
 * Don't use Internet Explorer
 * Don't use Safari
-* You can use Firefox if you really want to but Chrome is better
+* You can use Firefox if you really want to but Chrome is better. I suppose there could be a privacy case for Firefox over Chrome so your choice really.
 * Keep Chrome fully up to date.
 * Use incognito mode to do browsing sensitive sites
 * Always log out of any online service you use
