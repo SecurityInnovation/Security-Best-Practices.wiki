@@ -1,7 +1,7 @@
 #Passwords
 
 ##Threat
-Passwords are probably one of the weakest parts of the Internet (authors ramblings). They can be guessed, stolen, stored incorrectly, overused in repetition, found written next to computers, forcibly reset, and many more weaknesses.
+Passwords are probably one of the weakest parts of the Internet (authors ramblings). They can be guessed, stolen, stored incorrectly, overused in repetition, found written next to computers, forcibly reset, and many more weaknesses. Unfortunately better and easier authentication methods aren't widely deployed so we have to do our best to protect any passwords we create. 
 
 ##Solutions
 First of all whenever you hear password, you should think passphrase, gone are the days where you can use one word as a passphrase.
