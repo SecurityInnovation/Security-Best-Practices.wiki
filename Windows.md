@@ -14,4 +14,6 @@ For both Windows and Mac OS there are tons of security features that can be conf
 * Disable the windows key-logger!!!! https://theblogpirate.wordpress.com/2014/12/12/guide-way-to-disable-windows-10-preview-keylogger/ 
 * Disable cloud features
 * Setup regular system restore points and backups. This will save you some day.. Weekly restore/backup points are decent for most people)
-* Look at listening services using netstat and turn off the ones you do not need running on start up. Be careful though, if you turn off the wrong ones - you might not be able to login :)
+
+##Advanced
+* Look at listening services using netstat and turn off the ones you do not need running on start up. Be careful though, if you turn off the wrong ones - you might not be able to login.
