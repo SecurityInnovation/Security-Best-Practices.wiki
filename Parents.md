@@ -3,7 +3,7 @@ There is a long list of dangers on the Internet that your children could fall vi
 * Bullying
 * Child Predators
 * Seeing adult content at too young an age
-* Addition to computer / video games
+* Addiction to computer / video games
 * Advertising enticing your kids to spend money (your money)
 * All other threats mentioned in this site
 
@@ -14,12 +14,12 @@ Admittedly the above list is quite terrifying. On that fear alone I could probab
 * As much as possible try and keep computers in common spaces of the house. 
 * Recommend that your children only connect / communicate with friends they have met in person. Review their friends list with them
 * Educate your children on privacy settings and review them with them for their devices, apps, and online accounts.
-* Have a conversation about what to share and what not to share. For most children try and rain in the 'share everything' attitude and review any content posted publicly.
+* Have a conversation about what to share and what not to share. For most children try and reign in the 'share everything' attitude and review any content posted publicly.
 * It's ok to ask that your children permit you to be your friend online on their accounts but don't abuse the privilege by embarrassing them and commenting on every post they make. If they wouldn't share it with their mom it probably doesn't belong online. 
 
 ##On Bullying
-If your child is being bullied, whether it is at school or online it can be quite difficult to deal with. Online bullying can be quite hurtful, the perceived impact and reach of a comment can be quite broad and damaging. All social networks have policies to remove offensive posts, obviously the quicker you can address those posts the better. The social network also has the block features but that may mean that the conversation will continue without your ability to track and document it. 
+If your child is being bullied, whether it is at school or online it can be quite difficult to deal with. Online bullying can be quite hurtful, the perceived impact and reach of a comment can be quite broad and damaging. All social networks have policies to remove offensive posts, obviously the quicker you can address those posts the better. Social networks also has the block features but that may mean that the conversation will continue without your ability to track and document it. 
 
-When trying to resolve and correct behaviour of a bully with a school, police, or other parents often the person who documents the most evidence has the strongest case. Take notes and screen captures of every interaction and when you have enough evidence to take action do so.
+When trying to resolve and correct the behaviour of a bully with a school, police, or other parents often the person who documents the most evidence has the strongest case. Take notes and screen captures of every interaction and when you have enough evidence to take action do so.
 
-The worst thing you can do in any case of online bullying is fan the flames. It is better to say nothing then to respond to a bully online. If you are going to post anything at all simple post "This comment is unwanted and inappropriate". After which time if the bully continues to respond it is the very definition of harassment. If you or your child has expressed your dis-contempt with the actions of a bully and it continues you have much stronger ground to stand on. 
+The worst thing you can do in any case of online bullying is fan the flames. It is better to say nothing then to respond to a bully online. If you are going to post anything at all simply post "This comment is unwanted and inappropriate". After which time if the bully continues to respond it is the very definition of harassment. If you or your child has expressed their dis-contempt with the actions of a bully and it continues you have much stronger ground to stand on. 
