@@ -15,5 +15,5 @@ Passphrases should be:
 * Should be changed / rotated frequently how frequently is debatable (every 3-6 months), whenever I hear about a really big data breach of a large application in the news I remember it is time to change my password.
 
 ##Strongly Recommended 
-* Use a [[password manager|password-manager]] whenever possible
-* Enable [[2-Factor Authentication|2FA]] wherever possible
+* Use a [[password manager|password-managers]] whenever possible
+* Enable [[2-Factor Authentication|Two-Factor-Authentication]] wherever possible
