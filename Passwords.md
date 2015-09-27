@@ -14,6 +14,6 @@ Passphrases should be:
 * Not used on other sides (You shouldn't re-use the same password on your email, for banking etc.)
 * Should be changed / rotated frequently how frequently is debatable (every 3-6 months), whenever I hear about a really big data breach of a large application in the news I remember it is time to change my password.
 
-##Tips
+##Strongly Recommended 
 * Use a [[password manager|password-manager]] whenever possible
 * Enable [[2-Factor Authentication|2FA]] wherever possible
