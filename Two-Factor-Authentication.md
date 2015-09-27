@@ -12,4 +12,4 @@ The common method that most applications are using is password + a special verif
 
 ##Resources 
 
-* https://twofactorauth.org/ - Pretty Comprehensive list of sites that support Two Factor Authentication
+* https://twofactorauth.org/ - Pretty comprehensive list of sites that support Two Factor Authentication
