@@ -7,6 +7,12 @@ When sending an email there are no guarantees that the data is secure or encrypt
 If you have a sensitive file that you want to send to someone, consider compressing it into an archive file (.zip or .rar for example) then set a strong [[passphrase|Passwords]] on it to encrypt it. This is often done using the advanced settings of your archiving application. Then email the recipient the file and send them the password via another means. NOT OVER EMAIL. Consider using SMS or calling them to give them the password.
 
 ##Hard Solution
-Strong email security usually requires some technical forethought from the company / parties involved. Two leading solutions are PGP/GPG and SMIME. --More details to be added
+Strong email security usually requires some technical forethought from the company / parties involved. Two leading solutions are PGP/GPG and SMIME.
+
+For details on PGP/GPG encryption see this guide on OpenPGP for beginners: http://zacharyvoase.com/2009/08/20/openpgp/ 
+
+For details on SMIME please see this guide: http://www.esecurityplanet.com/views/article.php/3910181/Simple-Steps-to-Securing-Email-with-SMIME.htm
+
+--More details to be added
 
 
