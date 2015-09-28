@@ -11,6 +11,7 @@ On the black market, working iOS exploits draw the largest payouts. It is not un
 * Enable auto-lock on a short time-out
 * Do not Jailbreak any device you use regularly
 * Do not backup sensitive data to the iCloud service. If you are unsure of this, completely disable iCloud.
+* Ensure that [[GPS|GPS]] features are properly configured to not disclose your location.
 
 ##Additional Resources
 * http://www.zdnet.com/pictures/iphone-ipad-ios-9-privacy-security-settings-immediately/11/
