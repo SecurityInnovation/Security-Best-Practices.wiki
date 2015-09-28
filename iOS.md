@@ -1,5 +1,3 @@
-#iOS Mobile Device Security Guideline
-
 ##Threat
 On the black market, working iOS exploits draw the largest payouts. It is not unheard of for a working exploit to fetch over five hundred thousand USD. Apple is also said to be scanning the app store for malicious apps and perform security reviews on them but there is no clear indication how much review is actually performed and how secure users are from rogue apps. More practically users also need to protect their device if it is lost, stolen, or from unwanted inspection by border officials or police officers.
 
