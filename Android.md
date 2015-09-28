@@ -3,7 +3,7 @@ With many diverse offerings of Android devices and many variations in the operat
 
 ##Tips
 * Keep your phone up to date.
-* Put a strong [[password|passwords] or pattern.
+* Put a strong [[password|passwords]] or pattern.
 * Enable full disk encryption.
 * Ensure USB Debugging is off.
 * Ensure developer mode is not enabled.
