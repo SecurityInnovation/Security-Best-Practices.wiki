@@ -29,7 +29,7 @@ All of the items in this guide can be overwhelming. Don't treat these items as h
 1. [[Text Messaging SMS|Text Messaging SMS]]
 1. [[Chat (Gtalk / other messengers)|Chat]]
 1. [[Local Storage|Local-Storage]]
-1. [[Wifi Security|Wifi Security]]
+1. [[Wireless Networks|Wireless-Networks]]
 1. [[Windows Desktop|Windows]]
 1. [[Mac OS|Mac]]
 1. [[iOS Mobile Devices|iOS]]
