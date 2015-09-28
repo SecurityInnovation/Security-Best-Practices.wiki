@@ -9,7 +9,7 @@ If you intend to cross a border with a device that contains sensitive or persona
 
 ##Shared Wifi
 
-By norm, hotel / or even airport Wifi is among some of the worst wireless networks around for privacy and security. In most cases anyone on these networks can see everyone else's traffic. First you want to make sure that you are using these networks sparingly. Although it is often expensive, using your cellular data provider instead is a decent alternative. Where possible use a [[VPN|VPN] connection to encrypt all your traffic back to your home country/employer. Be diligent to ensure that all traffic is transmitted over a [[secure channel|SSL]].
+By norm, hotel / or even airport Wifi is among some of the worst wireless networks around for privacy and security. In most cases anyone on these networks can see everyone else's traffic. First you want to make sure that you are using these networks sparingly. Although it is often expensive, using your cellular data provider instead is a decent alternative. Where possible use a [[VPN|VPN]] connection to encrypt all your traffic back to your home country/employer. Be diligent to ensure that all traffic is transmitted over a [[secure channel|SSL]].
 
 ##Kiosk Computers
 
