@@ -1,4 +1,4 @@
-##Threat
+##Threats
 There is a long list of dangers on the Internet that your children could fall victim too. These threats include:
 * Bullying
 * Child Predators
@@ -10,9 +10,9 @@ There is a long list of dangers on the Internet that your children could fall vi
 ##Advice
 Admittedly the above list is quite terrifying. On that fear alone I could probably sell you a long list of tools and software to help you spy on your children's online activity, firewalls to restrict access to sites, and  apps to install on their phone's to track their movement, read all their text messages and turn their mic on when they are at parties. These draconian measures however, often push your children away from you and create an adversarial relationship between you and your children. The best advice I can give you about keeping your children safe online is to talk to them regularly about their online activity. There are many different conversations to be had with your children about the dangers online and as a parent you will need to decide for your children when the best time is to have these various conversations.
 
-##Tips
+##Best Practices
 * As much as possible try and keep computers in common spaces of the house. 
-* Recommend that your children only connect / communicate with friends they have met in person. Review their friends list with them
+* Recommend that your children only connect / communicate with friends they have met in person. Review their friends list with them.
 * Educate your children on privacy settings and review them with them for their devices, apps, and online accounts.
 * Have a conversation about what to share and what not to share. For most children try and reign in the 'share everything' attitude and review any content posted publicly.
 * It's ok to ask that your children permit you to be your friend online on their accounts but don't abuse the privilege by embarrassing them and commenting on every post they make. If they wouldn't share it with their mom it probably doesn't belong online. 
