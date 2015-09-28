@@ -3,7 +3,7 @@ Backups can be a life saver. If your device is ever lost, stolen, corrupted, or 
 
 ##Solutions
 ###Option 1
-Remote backups built into your OS such as Apple iCloud or Microsoft OneDrive are often the easiest way to backup your computer and data however they can also be the most vulnerable. Consider the recent iCloud incident where nude celebrity images were stolen from Apple iCloud. 
+Remote backups built into your OS such as Apple iCloud or Microsoft OneDrive are often the easiest way to backup your computer and data; however, they can also be the most vulnerable. Consider the recent iCloud incident where nude celebrity images were stolen from Apple iCloud. 
 
 ###Option 2
 If the data is sensitive in nature, all backups should be stored fully encrypted, either locally or remotely. For local backups, an encrypted external hard drive can be used specifically for the purpose of storing backups. However, you run the risk of losing your local device. For remote backups, data should be encrypted before uploading to third party servers and not relying on the third party to handle the encryption.
