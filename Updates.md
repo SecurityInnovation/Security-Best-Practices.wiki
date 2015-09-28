@@ -4,7 +4,7 @@ Software vendors frequently release new updates for software after vulnerabiliti
 
 ##Solution
 
-Update your Software. This includes:
+Update your software regularly (weekly would be ideal). This includes:
 * Browsers 
 * Operating systems 
 * Phones 
