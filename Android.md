@@ -12,7 +12,7 @@ With many diverse offerings of Android devices and many variations in the operat
 * Back up your device locally regularly - See section on [[Backups|Backups]].
 
 ##More Advanced
-Chances are the operating system that came with your phone is loaded with bloat wear and vulnerabilities from your cell phone service provider. It is strongly recommended that you remove the default installed operating system and use a trusted OS that is regularly updated. Where possible use a Nexus device with its stock OS or use official builds of the Cyanogen Mod (http://www.cyanogenmod.org/). Replacing your device OS can be an involved process and could damage your phone or void your warranty, so tread carefully. 
+Chances are the operating system that came with your phone is loaded with bloatware and vulnerabilities from your cell phone service provider. It is strongly recommended that you remove the default installed operating system and use a trusted OS that is regularly updated. Where possible use a Nexus device with its stock OS or use official builds of Cyanogen Mod (http://www.cyanogenmod.org/). Replacing your device OS can be an involved process and could damage your phone or void your warranty, so tread carefully. 
 
 ##Additional Resources
 * http://www.cyanogenmod.org/
