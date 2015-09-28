@@ -1,5 +1,3 @@
-#Email Security
-
 ##Threat
 When sending an email there are no guarantees that the data is secure or encrypted completely from the sender to the receiver. Often your connection to your email provider will be secured but after that you have no way of knowing if your email will be read or stored at some point before it reaches its destination. For this reason any sensitive information should not be transmitted over email without being properly encrypted. 
 
