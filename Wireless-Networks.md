@@ -1,6 +1,6 @@
 ##Threat
 
-If you connect to the 'Starbucks' Wifi or any other untrusted access point all of your traffic could be intercepted. Anyone else on the network is likely able to also view your traffic.
+If you connect to the 'Starbucks' wireless network or any other untrusted access point all of your traffic could be intercepted. Anyone else on the network is likely able to also view your traffic.
 
 ##Tips
 
