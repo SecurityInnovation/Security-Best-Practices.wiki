@@ -4,7 +4,7 @@ For both Windows and Mac OS there are tons of security features that can be conf
 * [[Local Storage|Local Storage]]
 * [[Password Managers |Password Managers]]
 * [[Backups|Backups]]
-* [[Browser Security|Browser Security]]
+* [[Browsers|Browsers]]
 
 ##Windows Specific 
 * Use the latest and 'greatest' version always!
