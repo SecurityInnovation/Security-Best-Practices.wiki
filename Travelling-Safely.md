@@ -13,7 +13,7 @@ By norm, hotel / or even airport Wifi is among some of the worst wireless networ
 
 ##Kiosk Computers
 
-Often hotels put these in lobbies or around the hotel for customers to access. 
+Often hotels put kiosk style computers in lobbies or around the hotel for customers to access. 
 
 It is not considered safe to perform any of the following actions on a Kiosk computer:
 * Login to anything (banking, social media, email, ANYTHING)
@@ -27,5 +27,5 @@ You may be OK to perform the following:
 * Visit Facebook / Twitter / Instagram to see if the last kiosk user is still logged in and kindly log them out
 
 ##Other Stuff
-* Consider using [[Tor|tor]] if your security / privacy needs are great.
+* Consider using [[Tor|tor]] if your security and privacy needs are great.
 * Wait until you get home to post your pictures (see [[Social Media|Social Media]])
