@@ -2,7 +2,7 @@
 By using 3rd party chat services such as Skype, Google Hangouts, Facebook Messenger, Apple's iMessage, and countless others, you open yourself up to having all of your private communications stored on that system's server indefinitely. There have also been many attempts (successful and unsuccessful) by governments to gain access to this data via court orders or by forcing companies to install backdoor access. Additionally, if any of these chat applications gets hacked, and it happens often (cough Snapchat), all of your conversations could be exposed.
 
 ##Solution
-Off-The-Record (OTR) Messagins is an encryption library that plugs into popular chat clients: Adium for Mac, or Pidgin for Windows and Nix. Adium and Pidgin support multiple chat protocols. OTR requires both parties to install the plugin in order to communicate securely. 
+Off-The-Record (OTR) Messagins is an encryption library that plugs into popular chat clients: Adium for Mac, or Pidgin for Windows. Adium and Pidgin support multiple chat protocols. OTR requires both parties to install the plugin in order to communicate securely. 
 
 Steps are as follows:
 
