@@ -7,6 +7,7 @@ By using 3rd party chat services such as Skype, Google Hangouts, Facebook Messen
 Off-The-Record (OTR) Messagins is an encryption library that plugs into popular chat clients: Adium for Mac, or Pidgin for Windows and Nix. Adium and Pidgin support multiple chat protocols. OTR requires both parties to install the plugin in order to communicate securely. 
 
 Steps are as follows:
+
 1. Download the chat client - [Pidgin](https://pidgin.im) or [Adium](https://adium.im)
 1. Connect your desired accounts (Google Hangouts, etc.)
 1. If using Pidgin, install the [OTR plugin](https://otr.cypherpunks.ca/index.php#downloads)
