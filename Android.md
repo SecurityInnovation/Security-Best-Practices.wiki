@@ -2,14 +2,14 @@
 With many diverse offerings of Android devices and many variations in the operating system the threat landscape for Android devices is quite broad. Often security patches are released but users do not install the updates. Cell phone providers and carriers are also in the habit of deploying custom branded versions of operating systems with their own vulnerable software preloaded, or failing to update custom branded versions with security new security patches.
 
 ##Tips
-* Keep your phone up to date
-* Put a strong [[password|passwords] or pattern
-* Enable full disk encryption
-* Ensure USB Debugging is off
-* Ensure developer mode is not enabled
-* Do not root your device
-* Where possible use a Nexus device as they are updated regularly
-* Back up your device locally regularly - See section on [[Backups|Backups]]
+* Keep your phone up to date.
+* Put a strong [[password|passwords] or pattern.
+* Enable full disk encryption.
+* Ensure USB Debugging is off.
+* Ensure developer mode is not enabled.
+* Do not root your device.
+* Where possible use a Nexus device as they are updated regularly.
+* Back up your device locally regularly - See section on [[Backups|Backups]].
 
 ##More Advanced
 Chances are the operating system that came with your phone is loaded with bloat wear and vulnerabilities from your cell phone service provider. It is strongly recommended that you remove the default installed operating system and use a trusted OS that is regularly updated. Where possible use a Nexus device with its stock OS or use official builds of the Cyanogen Mod (http://www.cyanogenmod.org/). Replacing your device OS can be an involved process and could damage your phone or void your warranty, so tread carefully. 
