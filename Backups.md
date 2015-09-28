@@ -10,4 +10,4 @@ Remote backups built into your OS such as Apple iCloud or Microsoft OneDrive are
 * Encrypt data locally before storing it remotely.
 * Test your backup system periodically to ensure that they work.
 * Where possible, backup your full system configuration in addition to all of your data.
-* Windows system restore is often not sufficient for backup purposes as malware often targets wipe it.
+* Windows system restore is often not sufficient for backup purposes as malware often attempts to wipe it and if the hard drive fails the backups are lost. 
