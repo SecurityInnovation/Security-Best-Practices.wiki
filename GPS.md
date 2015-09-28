@@ -1,5 +1,5 @@
 ##Threat
-Your phone/tablet's camera can be a great weakness in personal security if configured incorrectly. Sometimes by default or after a popup your phone will enable GPS tagging of all images you publish. This can mean that any image you post would reveal your exact location at the time of the image being posted. Additionally many mobile applications will use your GPS location and tag it to posts allowing anyone on that application to know your position.
+Your phone or tablet can be a great weakness in personal security if configured incorrectly. Malicious application can use the device GPS to track your location. Even non-malicious applications might be configured to post your location to social media. In addition, the camera application might enable GPS tagging of all images you publish. This means that any image you share would reveal your exact location.
 
 ##Solution
-Where possible disable this application feature and restrict individual apps from accessing the GPS location feature of your phone. For more information see the [[android|android]] and [[iOS|iOS]] sections
+Where possible disable the GPS and restrict individual apps from accessing the GPS location feature of your phone. For more information see the [[Android|Android]] and [[iOS|iOS]] sections
