@@ -22,7 +22,7 @@ All of the items in this guide can be overwhelming. Don't treat these items as h
 1. [[Social Media and Dating Sites|Social Media]]
 1. [[Social Engineering|Social Engineering]]
 1. [[Travelling Safely|Travelling Safely]]
-1. [[Browser Security|Browser Security]]
+1. [[Browser Security|Browsers]]
 1. [[Parents|Parents]]
 1. [[SSL /TLS|SSL]]
 1. [[Email|Email]]
