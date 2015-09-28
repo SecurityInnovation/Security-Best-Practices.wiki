@@ -13,4 +13,4 @@ Steps are as follows:
 1. Enable OTR and generate a private key/fingerprint
 1. Enable force encryption on all conversations
 
-**Note** OTR may not be easily available for Apple's iMessage. They do reportedly do their own end-to-end encryption however it is entirely within Apple's control, which may be subject to being subpoenaed or subject to mass surveillance (speculation).  For sensitive content, it is recommended that other methods of encryption be used instead of iMessage. See the [[SMS|SMS]] section for other alternative solutions.
+**Note:** OTR may not be easily available for Apple's iMessage. They do reportedly do their own end-to-end encryption however it is entirely within Apple's control, which may be subject to being subpoenaed or subject to mass surveillance (speculation).  For sensitive content, it is recommended that other methods of encryption be used instead of iMessage. See the [[Text Messaging|Text-Messaging-SMS]] section for other alternative solutions.
