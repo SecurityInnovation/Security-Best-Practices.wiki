@@ -1,4 +1,4 @@
-##Threat
+##Threats
 Social Engineering is a broad topic in security where an attacker will attempt to gain information or get you to perform an action by just talking to you. Often this is done either in person, over the phone, or via email but on every platform of the Internet there is someone trying to run some sort of social engineering scam against you.
 
 ##Things to Remember
