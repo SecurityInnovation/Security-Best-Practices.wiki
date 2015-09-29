@@ -5,5 +5,5 @@ Social media and dating sites can be loaded with people looking to misuse your p
 * If your security and privacy is important to you it is important to think very carefully about each and every post you make and what you choose to share. Not sharing is OK.
 * Review the privacy settings for all your social media accounts to ensure that your are only sharing information to the people you want. Keep in mind that "Friends of Friends" is a very large group of strangers.
 * Avoid the temptation to post location information "Having a great time at..." Where possible, post it at the end of the experience. "Had a great time last night at..." or not at all. Wait until you get home to post your vacation pictures.
-* To some people social media and dating accounts have more sensitive information than your banking information so be sure to protect them as such. See [[Passwords|Passwords]] and [[Two-Factor Authentication|Two-Factor Authentication]] Sections.
+* To some people social media and dating accounts have more sensitive information than your banking information so be sure to protect them as such. See [[Passwords|Passwords]] and [[Two-Factor Authentication|Two-Factor Authentication]] sections.
 * Avoid using the [[GPS tagging |GPS]] features in applications and in posting images.
