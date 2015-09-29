@@ -1,5 +1,5 @@
 ##Threats
-With many diverse offerings of Android devices and many variations in the operating system the threat landscape for Android devices is quite broad. Often security patches are released but users do not install the updates. Cell phone providers and carriers are also in the habit of deploying custom branded versions of operating systems with their own vulnerable software preloaded, or failing to update custom branded versions with security new security patches.
+With many diverse offerings of Android devices and many variations in the operating system the range of potential attacks against Android devices is quite broad. Often security patches are released but users do not install the updates. Cell phone providers and carriers are also in the habit of deploying custom branded versions of operating systems with their own vulnerable software preloaded, or failing to update custom branded versions with security new security patches.
 
 ##Best Practices
 * Keep your phone up to date.
