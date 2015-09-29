@@ -39,11 +39,6 @@ All of the items in this guide can be overwhelming. Don't treat these items as h
 1. [[VPN|VPN]]
 1. [[Tor|Tor]]
 
-##Additional Resources and References
-1. https://gist.github.com/grugq/353b6fc9b094d5700c70 - Point form quick free security advice. Some points come from this source but are expanded on for more accessibility
-2. https://storify.com/thegrugq/opsec-for-dating-websites - Specific advice for online dating safety
-3. http://www.irongeek.com/i.php?page=videos/bsidessf2015/201-fck-these-guys-practical-countersurveillance-lisa-lorenzin -- Still need to pull a few apps mentioned in this talk out and include them.
-
 ##Document Status
 This resource is a living document. It may never be fully complete, rather a guide that gets better and evolves over time. In this first iteration, the goal is to provide a very high-level overview of security and privacy threats in a broad area of topics. At this time this may mean that the solutions to implementing many of these best practices may require additional research and Googling. In time, this guide will include more resources, complete how-to's, along with anecdotes and stories to provide more context to users as to why taking these personal privacy and security measures are important. We hope you find this helpful.
 
