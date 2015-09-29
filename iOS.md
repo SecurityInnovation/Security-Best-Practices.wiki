@@ -14,4 +14,5 @@ For most people their mobile device is attached to their hip or glued to their h
 * Ensure that [[GPS|GPS]] features are properly configured to not disclose your location.
 
 ##Additional Resources
-* http://www.zdnet.com/pictures/iphone-ipad-ios-9-privacy-security-settings-immediately/11/
+* iOS Privacy and Security Settings Guide - http://www.zdnet.com/pictures/iphone-ipad-ios-9-privacy-security-settings-immediately/11/
+* Mobile Security in 2 minutes - https://www.youtube.com/watch?v=7cTPTQVUDs4?rel=0 
