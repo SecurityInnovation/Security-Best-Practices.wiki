@@ -14,5 +14,5 @@ If you are using your employer's device, you likely already have the infrastruct
 ###Modest Solution
 For a small monthly fee, there are many VPN service providers that will allow you to connect to their network and tunnel all your traffic through them. This would protect you from most risks while travelling or using untrusted WiFi access points. The problem with this approach however is how do you trust the VPN provider? This can be a difficult question to answer and it only comes after you do your homework and research all the different connection options.
 
-##Harder Solution
+###Harder Solution
 Consider using the [[Tor|Tor]] Network to establish your VPN connection. Truthfully, it's not that difficult. It just takes reading a few of the getting started guides and testing it out to ensure that it's working correctly before you put your life on the line.
