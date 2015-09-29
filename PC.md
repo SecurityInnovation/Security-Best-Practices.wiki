@@ -1,19 +1,19 @@
-##Intro
-For both Window and Mac OS X there are tons of security features that can be configured and modified in various configurations to affect the security posture of your system. The following sections should also be considered when you are thinking about the security posture of your device:
+##Threat
+Your desktop or laptop computer is a prime target for malicious users. If they're able to compromise your device they can steal your passwords, files, and other sensitive data, as well as bypassing many of the security controls you might have put in place. Malicious users often target Windows PC users.
+
+##Solution
+For Windows PCs there are tons of security features that can be configured and modified in various configurations to affect the security posture of your system. The following sections should also be considered when you are thinking about the security posture of your device:
 
 * [[Local Storage|Local Storage]]
 * [[Password Managers |Password Managers]]
 * [[Backups|Backups]]
 * [[Browsers|Browsers]]
 
-##PC Specific 
-* Use the latest and 'greatest' version always!
-* Turn Automatic Updates 'On', this probably does more good than harm
-* Ensure that the Firewall is enabled
-* Use an antivirus application. Truthfully antivirus applications are way overrated, they are just a small part of your overall security. For most users applying regular patches will do more for your security posture then an antivirus application but it will not overly hinder your system and given the high volume of Windows exploits it is necessary.
+##Best Practices
+* Use the latest version of Windows as Microsoft tends to include more security features with each iteration.  
+* Turn Automatic Updates 'On', and ensure that your computer is regularly updated to prevent known attacks on Windows from affected you.
+* Ensure that the Firewall is enabled.
+* Use an antivirus application. Truthfully antivirus applications are way overrated, they are just a small part of your overall security. For most users applying regular patches will do more for your security posture then an antivirus application, but antivirus applications can catch and prevent known malware.
 * Disable the windows key-logger!!!! https://theblogpirate.wordpress.com/2014/12/12/guide-way-to-disable-windows-10-preview-keylogger/ 
-* Disable cloud features
-* Setup regular system restore points and backups. This will save you some day. Weekly restore/backup points are decent for most people)
-
-##Advanced
-* Look at listening services using netstat and turn off the ones you do not need running on start up. Be careful though, if you turn off the wrong ones - you might not be able to login.
+* Disable cloud features if you're concerned of uploading sensitive data to the cloud.
+* Schedule regular system restore points and perform backups to encrypted external drives.
