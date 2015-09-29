@@ -12,3 +12,5 @@ For details on PGP/GPG encryption see this guide on OpenPGP for beginners: http:
 For details on SMIME please see this guide: http://www.esecurityplanet.com/views/article.php/3910181/Simple-Steps-to-Securing-Email-with-SMIME.htm
 
 
+##Resources
+Email Security in 2 minutes - https://www.youtube.com/watch?v=AeXgTnhj_jo?rel=0
