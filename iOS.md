@@ -1,5 +1,5 @@
-##Threats
-On the black market, working iOS exploits draw the largest payouts. It is not unheard of for a working exploit to fetch over five hundred thousand USD. Apple is also said to be scanning the app store for malicious apps and perform security reviews on them but there is no clear indication how much review is actually performed and how secure users are from rogue apps. More practically users also need to protect their device if it is lost, stolen, or from unwanted inspection by border officials or police officers.
+##Threatsr mov
+For most people their mobile device is attached to their hip or glued to their hands for every waking hour of the day (and then some). It carries in some cases more personal information than your computer including images, location, contacts and an active connection with all your social media accounts. It is the key to your digital life. How can users best protect their digital lives if their device is lost or stolen? Additionally, users need to protect themselves against a full range of threats that could compromise their personal data; from mass surveillance, rogue applications, and excessive data collection the list of threats is quite long.
 
 ##Best Practices
 * Use a secure lock-screen password, if you use your fingerprint for everyday use you can set a much longer pass-phrase for use on reboot.
@@ -10,7 +10,7 @@ On the black market, working iOS exploits draw the largest payouts. It is not un
 * Review each installed application's requested features and limit them as much as possible. They can always be re-enabled on demand.
 * Enable auto-lock on a short time-out
 * Do not Jailbreak any device you use regularly
-* Do not backup sensitive data to the iCloud service. If you are unsure of this, completely disable iCloud.
+* Do not backup sensitive data to the iCloud service. If you are unsure of this, completely disable iCloud. You can backup a complete image of your device locally using itunes. Store this backup securely.
 * Ensure that [[GPS|GPS]] features are properly configured to not disclose your location.
 
 ##Additional Resources
