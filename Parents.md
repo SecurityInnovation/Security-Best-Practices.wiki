@@ -26,4 +26,4 @@ When trying to resolve and correct the behavior of a bully by approaching the sc
 The worst thing you can do in any case of online bullying is fan the flames. It is better to say nothing then to respond to a bully online. If you are going to post anything at all simply post "This comment is unwanted and inappropriate". After which time if the bully continues to respond it is the very definition of harassment. If you or your child has expressed their discontent with the actions of a bully, and it continues, you have much stronger case.
 
 ##Resources
-https://needhelpnow.ca/app/en/ - Great new site with resources for parents and children on keeping safe online.
+* https://needhelpnow.ca/app/en/ - Great new site with resources for parents and children on keeping safe online.
