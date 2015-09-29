@@ -1,4 +1,4 @@
-##Threat
+##Threats
 
 Your browser is where you interact with the Internet. At some point or another all of your personal information goes through your browser. Not all browsers are created equal, and this is especially true from a security perspective. 
 
