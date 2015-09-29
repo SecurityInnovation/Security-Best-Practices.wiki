@@ -15,3 +15,6 @@ Passphrases should be:
 ##Strongly Recommended 
 * Use a [[password manager|password-managers]] whenever possible
 * Enable [[2-Factor Authentication|Two-Factor-Authentication]] wherever possible
+
+##Additional Resources
+* Password Security in 2 Minutes - https://www.youtube.com/watch?v=FsrOXgZKa7U?rel=0
