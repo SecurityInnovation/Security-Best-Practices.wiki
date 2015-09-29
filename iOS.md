@@ -1,5 +1,5 @@
-##Threatsr mov
-For most people their mobile device is attached to their hip or glued to their hands for every waking hour of the day (and then some). It carries in some cases more personal information than your computer including images, location, contacts and an active connection with all your social media accounts. It is the key to your digital life. How can users best protect their digital lives if their device is lost or stolen? Additionally, users need to protect themselves against a full range of threats that could compromise their personal data; from mass surveillance, rogue applications, and excessive data collection the list of threats is quite long.
+##Threats
+For most people their mobile device is attached to their hip or glued to their hands for every waking hour of the day (and then some). In some ways it holds more personal information than your computer including: images, location, contacts and an active connection with all your social media accounts. It is the key to your digital life. How can users best protect their digital lives if their device is lost or stolen? Additionally, users need to protect themselves against a full range of threats that could compromise their personal data; from mass surveillance, rogue applications, and excessive data collection the list of threats is quite long.
 
 ##Best Practices
 * Use a secure lock-screen password, if you use your fingerprint for everyday use you can set a much longer pass-phrase for use on reboot.
