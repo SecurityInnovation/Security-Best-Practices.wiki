@@ -1,4 +1,4 @@
-##Threat
+##Threats
 Windows PCs continues to be the dominant operating system for laptop and desktop computers, but a [significant number of users use Macs and the OS X operating system](http://gs.statcounter.com/#desktop-os-ww-monthly-201508-201508-bar). In the past people believed that Macs could not get viruses, but recently [more and more malware have appeared targeting OS X](http://www.digitaltrends.com/computing/can-macs-get-viruses/). You are also open to many of the other threats discussed in this document.
 
 ##Solution
