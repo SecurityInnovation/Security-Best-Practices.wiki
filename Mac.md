@@ -1,5 +1,5 @@
 ##Intro
-For both Windows and Mac OS there are tons of security features that can be configured and modified in various configurations to affect the security posture of your system. The following sections should also be considered when you are thinking about the security posture of your device:
+For both Windows and Mac OS there are tons of security features that can be configured and modified in various configurations to affect the security posture of your system. The following sections should also be considered when you are thinking about the overall security of your device:
 
 * [[Local Storage|Local Storage]]
 * [[Password Managers |Password Managers]]
