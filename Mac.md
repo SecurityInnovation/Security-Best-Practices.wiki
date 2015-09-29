@@ -9,6 +9,7 @@ For both Windows and Mac OS there are tons of security features that can be conf
 
 ##Mac Specific 
 * Only install trusted applications from app store (enable Gatekeeper).
-* Ensure that the Firewall is enabled
+* Ensure that the Firewall is enabled.
 * Disable iCloud storage but enable find my mac feature (these will take some tinkering with settings to get it right). Test the find my mac feature before you need it.
-* Enable a strong lock screen [[Password|Passwords]]
+* Enable a strong lock screen [[Password|Passwords]].
+* Be weary of applications that ask you for your admin password.
