@@ -19,4 +19,4 @@ For OS X there are tons of security features that can be configured and modified
 * Disable the guest account.
 
 ##Resources
-* http://www.macworld.com/article/2048160/how-the-nsa-snoop-proofs-its-macs.html - For the highly security conscience user, check out this guide.
+* For the highly security conscious user, check out this guide - http://www.macworld.com/article/2048160/how-the-nsa-snoop-proofs-its-macs.html
