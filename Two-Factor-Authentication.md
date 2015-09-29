@@ -1,4 +1,4 @@
-#Threats
+##Threats
 If an attacker gains access to your password through either malware or just plain guessing, they can log into your online accounts that may contain sensitive data. Two-factor authentication, sometimes known as 2FA, introduces another layer security that a malicious user needs to bypass.
 
 ##Solution
