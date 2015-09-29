@@ -17,6 +17,7 @@ For OS X there are tons of security features that can be configured and modified
 * Enable a strong lock screen [[password|Passwords]].
 * Be wary of applications that ask you for your admin password or need administrator permissions to run.
 * Disable the guest account.
+* Schedule regular Time Machine backups to an encrypted external drive. Time Machine backs up your data as well as system files.
 
 ##Resources
 * For the highly security conscious user, check out this guide - http://www.macworld.com/article/2048160/how-the-nsa-snoop-proofs-its-macs.html
