@@ -18,3 +18,4 @@ Chances are the operating system that came with your phone is loaded with bloatw
 ##Additional Resources
 * http://www.cyanogenmod.org/
 * https://bluebox.com/android-user-security-guide/ 
+* Mobile Security in 2 minutes - https://www.youtube.com/watch?v=7cTPTQVUDs4?rel=0 
