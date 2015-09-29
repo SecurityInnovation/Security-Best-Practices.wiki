@@ -5,7 +5,7 @@ For both Windows and Mac OS there are tons of security features that can be conf
 * [[Password Managers |Password Managers]]
 * [[Backups|Backups]]
 * [[Browsers|Browsers]]
-* Enable automatic [[updates|Updates]]
+* [[Updates|Updates]]
 
 ##Mac Specific 
 * Only install trusted applications from app store (enable Gatekeeper).
