@@ -1,4 +1,4 @@
-##Threat
+##Threats
 Your desktop or laptop computer is a prime target for malicious users. If they're able to compromise your device they can steal your passwords, files, and other sensitive data, as well as bypassing many of the security controls you might have put in place. Malicious users often target Windows PC users.
 
 ##Solution
