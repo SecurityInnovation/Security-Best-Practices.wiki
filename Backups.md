@@ -1,4 +1,4 @@
-##Threat
+##Threats
 Backups can be a life saver. If your device is ever lost, stolen, corrupted, or compromised in any way you can quickly revert to a backup. However, depending on your backup methodology you can expose yourself to additional risk by opening your backups to compromise.
 
 ##Solutions
