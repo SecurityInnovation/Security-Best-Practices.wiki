@@ -14,7 +14,7 @@ For OS X there are tons of security features that can be configured and modified
 * Only install trusted applications from the Mac App Store (enable Gatekeeper).
 * Ensure that the Firewall is enabled.
 * Disable iCloud storage if you're concerned about uploading sensitive data to the cloud, but enable the "Find my Mac" feature (this will take some tinkering with settings to get it right). Test the "Find my Mac" feature before you need it.
-* Enable a strong lock screen [[Password|Passwords]].
+* Enable a strong lock screen [[password|Passwords]].
 * Be wary of applications that ask you for your admin password or need administrator permissions to run.
 * Disable the guest account.
 
