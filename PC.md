@@ -14,6 +14,6 @@ For Windows PCs there are tons of security features that can be configured and m
 * Turn Automatic Updates 'On', and ensure that your computer is regularly updated to prevent known attacks on Windows from affected you.
 * Ensure that the Firewall is enabled.
 * Use an antivirus application. Truthfully antivirus applications are way overrated, they are just a small part of your overall security. For most users applying regular patches will do more for your security posture then an antivirus application, but antivirus applications can catch and prevent known malware.
-* Disable the windows key-logger!!!! https://theblogpirate.wordpress.com/2014/12/12/guide-way-to-disable-windows-10-preview-keylogger/ 
+* If using Windows 10 [disable the windows key-logger!](http://www.pcworld.com/article/2974057/windows/how-to-turn-off-windows-10s-keylogger-yes-it-still-has-one.html)
 * Disable cloud features if you're concerned of uploading sensitive data to the cloud.
 * Schedule regular system restore points and perform backups to encrypted external drives.
