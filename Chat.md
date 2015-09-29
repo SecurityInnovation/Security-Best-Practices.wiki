@@ -1,4 +1,4 @@
-##Threat
+##Threats
 By using 3rd party chat services such as Skype, Google Hangouts, Facebook Messenger, Apple's iMessage, and countless others, you open yourself up to having all of your private communications stored on that system's server indefinitely. There have also been many attempts (successful and unsuccessful) by governments to gain access to this data via court orders or by forcing companies to install backdoor access ([[EFF Applauds Apple’s Refusal of Government Demand for iMessage Backdoor|https://www.eff.org/deeplinks/2015/09/eff-applauds-apples-refusal-government-demand-imessage-backdoor]]). Additionally, if any of these chat applications gets hacked, which happens often ([[Whatsapp Web Vulnerability Puts 200 Million Users at Risk|https://www.eff.org/deeplinks/2015/09/eff-applauds-apples-refusal-government-demand-imessage-backdoor]]), all of your conversations could be exposed.
 
 ##Solution
