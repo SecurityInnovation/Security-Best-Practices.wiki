@@ -5,6 +5,7 @@ There are all kinds of additional dangers to be concerned with while travelling 
 ###Border Crossing Threat 
 
 **This is not legal advice**
+
 If you intend to cross a border with a device that contains sensitive or personal information, recognize that in most countries the border officials do have authorization to search and seize anything that enters the country. This includes cell phones and laptops. There have been a few cases that argue this point a bit but it usually applies to individuals re-entering their own country. As a foreigner entering another country, your devices, generally speaking, don't have very many rights to exemption from search.
 
 ###Border Crossing Best Practices
