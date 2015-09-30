@@ -8,4 +8,4 @@ Social media and dating sites can be loaded with people looking to misuse your p
 * Avoid broadcasting vacation plans on social media as well. Do not make posts in advance like "Heading to ... in a week" or "Heading out to ...".
 * To some people social media and dating accounts have more sensitive information than your banking information so be sure to protect them as such. See [[Passwords|Passwords]] and [[Two-Factor Authentication|Two-Factor Authentication]] sections.
 * Avoid using the [[GPS tagging |GPS]] features in applications and in posting images.
-* Log out of and clear browsing history on shared computers. 
+* Log out of and clear browsing history on shared computers or alternatively use "incognito" or "Inprivate" browser modes and explicitly log in every time.
