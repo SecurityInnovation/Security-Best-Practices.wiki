@@ -9,7 +9,7 @@ There are all kinds of additional dangers to be concerned with while travelling 
 If you intend to cross a border with a device that contains sensitive or personal information, recognize that in most countries the border officials do have authorization to search and seize anything that enters the country. This includes cell phones and laptops. There have been a few cases that argue this point a bit but it usually applies to individuals re-entering their own country. As a foreigner entering another country, your devices, generally speaking, don't have very many rights to exemption from search.
 
 ###Border Crossing Best Practices
-* Fully encrypt all devices ([[Local Storage|Local Storage]] with a strong [[Passphrase| Passwords]].
+* Fully encrypt all device's [[Local Storage|Local Storage]] with a strong [[Passphrase| Passwords]].
 * Turn off your devices completely when crossing a border. This will make the device resilient to many other types of attack. If a border official seizes your device in this case, it will be difficult for them to break the encryption. If they wish to search the device, at least now you will have to be present to reveal the encryption passphrase. 
 * If you are asked to turn over your passphrase you will have to weigh the choice between your potential refused entry into the country and the risk of having that data turned over.
 
