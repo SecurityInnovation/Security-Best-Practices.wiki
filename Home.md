@@ -1,5 +1,6 @@
 #Security Best Practices
-An Incomplete Security and Privacy Guide for the Masses
+
+A Security and Privacy Guide for non-technical users
 
 ##About
 
