@@ -10,3 +10,5 @@ Update your software regularly (weekly would be ideal). This includes:
 * Phones 
 * Apps 
 * All other software you depend on
+
+When possible enabling software, such as Windows, to update automatically.
