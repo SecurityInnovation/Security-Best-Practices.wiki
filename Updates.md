@@ -11,4 +11,4 @@ Update your software regularly (weekly would be ideal). This includes:
 * Apps 
 * All other software you depend on
 
-When possible enabling software, such as Windows, to update automatically.
+Set software, such as Windows, to update automatically.
